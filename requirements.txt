@@ -1,0 +1,7 @@
+python
+streamlit
+power-bi
+data-analytics
+artificial-intelligence
+job-market-analysis
+plotly
